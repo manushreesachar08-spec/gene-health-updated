@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .card-medical {
+    @apply bg-white/90 dark:bg-[#101426]/80 backdrop-blur-xl rounded-2xl border border-slate-200/80 dark:border-wisteria-400/20 shadow-sm dark:shadow-[0_8px_32px_rgba(9,11,20,0.45)] transition-all duration-300;
+  }
+
+  .glass-card-3d {
+    @apply card-medical hover:-translate-y-1 hover:shadow-lg dark:hover:border-iris-400/50 dark:hover:shadow-[0_14px_40px_rgba(99,91,255,0.18)];
+    transform-style: preserve-3d;
+  }
+}
+
+/* Form controls in Light & Dark Modes */
+input:not([type='checkbox']):not([type='radio']),
+select,
+textarea {
+  @apply dark:bg-[#090B14]/80 dark:text-slate-100 dark:border-wisteria-400/25 dark:placeholder-slate-500;
+}
+
+/* Lightweight CSS 3D DNA Helix & Molecular Animations */
+@keyframes dna-orbit {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes float-particle {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(-16px) translateX(8px);
+    opacity: 0.75;
+  }
+}
+
+@keyframes pulse-aura {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.7;
+  }
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-dna-helix {
+  transform-style: preserve-3d;
+  animation: dna-orbit 14s linear infinite;
+}
+
+.animate-float-particle {
+  animation: float-particle 7s ease-in-out infinite;
+}
+
+.animate-pulse-aura {
+  animation: pulse-aura 8s ease-in-out infinite;
+}
+
+.animate-page-enter {
+  animation: page-enter 0.28s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-dna-helix,
+  .animate-float-particle,
+  .animate-pulse-aura,
+  .animate-page-enter {
+    animation: none !important;
+  }
+}

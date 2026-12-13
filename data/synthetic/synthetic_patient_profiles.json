@@ -1,0 +1,192 @@
+[
+  {
+    "patient_code": "GB-1006",
+    "full_name": "Claire Bennett",
+    "age": 31,
+    "gender": "Female",
+    "contact_phone": "+1-555-0244",
+    "contact_email": "claire.bennett@example.org",
+    "address": "315 Oakmont Terrace, Demo City",
+    "partner_name": "Marcus Bennett",
+    "partner_age": 33,
+    "partner_gender": "Male",
+    "partner_medical_history": "No family history of neuromuscular or neurodegenerative disorders.",
+    "known_genetic_conditions": "Huntington Disease Family Risk (Confirmed HTT 42 CAG repeat)",
+    "carrier_status": "affected",
+    "partner_carrier_status": "non_carrier",
+    "genetic_test_results": "Patient confirmed heterozygous HTT CAG expansion (42 repeats); Partner 18/19 repeats.",
+    "unknown_genetic_status": "None for HTT.",
+    "family_history": "Maternal father diagnosed with Huntington Disease at age 46.",
+    "primary_condition_interest": "huntington_disease",
+    "assessment_status": "Requires Review",
+    "family": [
+      [
+        "Evelyn Hayes",
+        "Maternal Grandmother",
+        "maternal",
+        1,
+        "None reported",
+        "no_known_condition",
+        "Healthy."
+      ],
+      [
+        "Gregory Hayes",
+        "Maternal Grandfather",
+        "maternal",
+        1,
+        "Huntington Disease",
+        "affected",
+        "Confirmed HTT expansion."
+      ],
+      [
+        "Patricia Bennett",
+        "Paternal Grandmother",
+        "paternal",
+        1,
+        "None reported",
+        "no_known_condition",
+        "Unremarkable."
+      ],
+      [
+        "Robert Bennett",
+        "Paternal Grandfather",
+        "paternal",
+        1,
+        "None reported",
+        "no_known_condition",
+        "Unremarkable."
+      ],
+      [
+        "Diane Hayes",
+        "Mother",
+        "maternal",
+        2,
+        "Huntington Disease",
+        "affected",
+        "Confirmed HTT expansion."
+      ],
+      [
+        "Alan Hayes",
+        "Father",
+        "paternal",
+        2,
+        "None reported",
+        "no_known_condition",
+        "Normal repeats."
+      ],
+      [
+        "Claire Bennett",
+        "Patient",
+        "patient",
+        3,
+        "Huntington Disease",
+        "affected",
+        "Confirmed HTT 42 repeats."
+      ],
+      [
+        "Marcus Bennett",
+        "Partner",
+        "partner",
+        3,
+        "Huntington Disease",
+        "no_known_condition",
+        "Confirmed non-expanded."
+      ]
+    ]
+  },
+  {
+    "patient_code": "GB-1007",
+    "full_name": "Sophia Patel",
+    "age": 29,
+    "gender": "Female",
+    "contact_phone": "+1-555-0288",
+    "contact_email": "sophia.patel@example.org",
+    "address": "482 Riverbend Way, Demo City",
+    "partner_name": "Arjun Patel",
+    "partner_age": 31,
+    "partner_gender": "Male",
+    "partner_medical_history": "Normal coagulation profile; no bleeding disorder history.",
+    "known_genetic_conditions": "Hemophilia A Carrier (Confirmed F8 intron 22 inversion)",
+    "carrier_status": "carrier",
+    "partner_carrier_status": "non_carrier",
+    "genetic_test_results": "Patient confirmed X-linked F8 carrier; Partner unaffected male (X^A Y).",
+    "unknown_genetic_status": "None for F8.",
+    "family_history": "Maternal brother affected with severe Hemophilia A.",
+    "primary_condition_interest": "hemophilia_a",
+    "assessment_status": "Requires Review",
+    "family": [
+      [
+        "Neha Desai",
+        "Maternal Grandmother",
+        "maternal",
+        1,
+        "Hemophilia A",
+        "confirmed_carrier",
+        "Obligate carrier."
+      ],
+      [
+        "Kiran Desai",
+        "Maternal Grandfather",
+        "maternal",
+        1,
+        "None reported",
+        "no_known_condition",
+        "Unaffected."
+      ],
+      [
+        "Meena Patel",
+        "Paternal Grandmother",
+        "paternal",
+        1,
+        "None reported",
+        "no_known_condition",
+        "Unaffected."
+      ],
+      [
+        "Rajesh Patel",
+        "Paternal Grandfather",
+        "paternal",
+        1,
+        "None reported",
+        "no_known_condition",
+        "Unaffected."
+      ],
+      [
+        "Kavita Desai",
+        "Mother",
+        "maternal",
+        2,
+        "Hemophilia A",
+        "confirmed_carrier",
+        "Confirmed F8 carrier."
+      ],
+      [
+        "Vikram Desai",
+        "Father",
+        "paternal",
+        2,
+        "None reported",
+        "no_known_condition",
+        "Unaffected."
+      ],
+      [
+        "Sophia Patel",
+        "Patient",
+        "patient",
+        3,
+        "Hemophilia A",
+        "confirmed_carrier",
+        "Confirmed F8 carrier."
+      ],
+      [
+        "Arjun Patel",
+        "Partner",
+        "partner",
+        3,
+        "Hemophilia A",
+        "no_known_condition",
+        "Unaffected male."
+      ]
+    ]
+  }
+]

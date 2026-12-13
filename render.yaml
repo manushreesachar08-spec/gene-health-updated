@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: genebridge-ai-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python init_db_script.py
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    disk:
+      name: genebridge-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: ENABLE_DEMO_AUTH
+        value: "false"
+      - key: GENEBRIDGE_DB_PATH
+        value: /var/data/genebridge.db
+      - key: GENEBRIDGE_CHROMA_PATH
+        value: /var/data/chroma_db
+      - key: GENEBRIDGE_JWT_SECRET
+        generateValue: true
+      - key: GENEBRIDGE_ENCRYPTION_KEY
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: CORS_ORIGINS
+        value: https://genebridge-ai-web.onrender.com
+
+  - type: web
+    name: genebridge-ai-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        value: https://genebridge-ai-api.onrender.com

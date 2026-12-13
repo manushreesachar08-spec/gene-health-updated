@@ -1,0 +1,362 @@
+record_id,scenario_group_id,condition_key,disease_name,inheritance_pattern,mother_status,father_status,mother_confirmed_carrier,father_confirmed_carrier,mother_affected,father_affected,unknown_status_flag,missing_info_count,maternal_family_history,paternal_family_history,simulated_affected_prob,simulated_carrier_prob,simulated_risk_tier,label_origin,split
+SYN-0003,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0004,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0005,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0006,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0009,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0014,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0015,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0016,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0019,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0022,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0024,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0028,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0029,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0039,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0052,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,0,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0053,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0055,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0058,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0062,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0068,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0079,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0081,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0082,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0085,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0086,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0091,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0093,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,0,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0094,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0098,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0099,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0101,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0105,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0106,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0108,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0109,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0113,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0115,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0118,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0123,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0128,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0130,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0132,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,1,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0136,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0139,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0144,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0146,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0147,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0148,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0149,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0151,beta_thalassemia__carrier__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0157,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,1,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0158,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0160,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0164,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0168,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0169,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,1,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0170,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0175,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0181,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,0,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0182,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0185,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0186,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0187,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0189,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0191,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0195,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0202,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0203,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0206,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0213,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0216,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0217,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,1,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0220,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0222,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0225,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0229,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,0,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0235,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,1,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0242,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0244,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0246,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0250,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0251,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0252,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0256,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0261,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0262,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0265,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0271,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0274,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0276,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0277,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0279,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0280,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0283,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0286,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0289,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0294,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0296,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0301,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,1,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0315,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0319,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,0,0,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0327,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0335,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0337,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0339,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0342,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0344,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0356,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0357,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0358,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0363,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0367,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0371,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0376,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0377,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0380,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0388,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,0,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0392,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0393,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0398,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0399,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0403,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,1,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0406,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0409,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0411,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0416,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0427,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0428,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0429,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0430,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0437,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0438,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0442,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0445,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0447,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,0,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0453,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0455,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0457,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0458,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0463,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,1,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0464,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0465,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0470,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0476,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0477,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,0,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0479,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0480,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0481,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0485,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0487,beta_thalassemia__carrier__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0489,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0492,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,1,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0495,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,0,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0501,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0503,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0508,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0514,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0521,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0527,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0532,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0534,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0535,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0537,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0538,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0540,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0544,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0549,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0554,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0555,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0557,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0566,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0568,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0571,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,0,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0572,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0573,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0575,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0576,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0577,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0578,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0580,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0584,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0586,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0595,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0596,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0601,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,1,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0604,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0605,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0609,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0612,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0613,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,0,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0615,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0619,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,1,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0620,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0625,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0632,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0635,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0637,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0640,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0642,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0651,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0652,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0661,beta_thalassemia__carrier__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0672,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0674,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0675,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0676,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0679,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,1,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0683,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0685,beta_thalassemia__carrier__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0687,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0688,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,0,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0690,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0693,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,0,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0696,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,1,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0700,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0703,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0708,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0710,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,1,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0711,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0715,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0717,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0739,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0741,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0742,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0743,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0748,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0749,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0751,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,0,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0760,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0765,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0768,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0771,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0774,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0781,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0784,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,0,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0788,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0790,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0793,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0802,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0804,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0805,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,1,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0811,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,0,0,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0812,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0819,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0824,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0825,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0832,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,0,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0836,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0839,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0844,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0848,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0853,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0854,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0855,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0859,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0862,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0866,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0867,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0873,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0874,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0876,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0877,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0882,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0883,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0885,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0886,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0889,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0897,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0898,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0901,beta_thalassemia__carrier__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0904,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0905,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0907,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0908,sickle_cell__affected__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0909,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0911,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0912,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0915,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0916,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0919,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0920,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0922,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0926,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0928,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0933,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0937,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0939,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0942,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,1,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0945,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0951,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0955,beta_thalassemia__carrier__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0961,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,1,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0964,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0965,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0970,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0976,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0979,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0981,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,1,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0983,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0987,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0989,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0993,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0994,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0998,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-0999,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1008,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1010,sickle_cell__non_carrier__non_carrier,sickle_cell,Sickle Cell Disease,Autosomal Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1011,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1012,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1018,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1023,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1029,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1030,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1031,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1032,duchenne_md__unknown__unknown,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1033,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,1,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1039,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1041,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1046,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1052,sickle_cell__carrier__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1057,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1059,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1063,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1072,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,0,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1073,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1081,beta_thalassemia__unknown__unknown,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1083,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,0,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1089,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1090,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1093,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1097,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1099,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,1,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1100,sickle_cell__unknown__affected,sickle_cell,Sickle Cell Disease,Autosomal Recessive,unknown,affected,0,0,0,1,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1101,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,1,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1105,beta_thalassemia__carrier__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,non_carrier,1,0,0,0,0,0,1,0,0.0,50.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1107,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,0,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1109,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1113,cystic_fibrosis__unknown__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,carrier,0,1,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1115,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1117,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1119,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,1,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1122,duchenne_md__non_carrier__non_carrier,duchenne_md,Duchenne Muscular Dystrophy,X-Linked Recessive,non_carrier,non_carrier,0,0,0,0,0,0,0,0,0.0,0.0,Low_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1123,beta_thalassemia__unknown__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1125,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,0,1,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1126,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1127,hemophilia_a__unknown__non_carrier,hemophilia_a,Hemophilia A,X-Linked Recessive,unknown,non_carrier,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1132,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,0,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1135,beta_thalassemia__affected__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,affected,0,0,1,1,0,0,0,1,100.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1137,cystic_fibrosis__affected__non_carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1141,beta_thalassemia__carrier__affected,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1147,beta_thalassemia__affected__non_carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,non_carrier,0,0,1,0,0,0,1,0,0.0,100.0,Carrier_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1149,cystic_fibrosis__unknown__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1155,cystic_fibrosis__carrier__carrier,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,carrier,1,1,0,0,0,0,1,0,25.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1167,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1174,huntington_disease__affected__affected,huntington_disease,Huntington Disease,Autosomal Dominant,affected,affected,0,0,1,1,0,0,1,1,75.0,0.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1179,cystic_fibrosis__non_carrier__unknown,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1180,huntington_disease__unknown__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,unknown,unknown,0,0,0,0,1,2,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1185,cystic_fibrosis__carrier__affected,cystic_fibrosis,Cystic Fibrosis,Autosomal Recessive,carrier,affected,1,0,0,1,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1187,hemophilia_a__carrier__unknown,hemophilia_a,Hemophilia A,X-Linked Recessive,carrier,unknown,1,0,0,0,1,1,1,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1189,beta_thalassemia__affected__carrier,beta_thalassemia,Beta-Thalassemia,Autosomal Recessive,affected,carrier,0,1,1,0,0,0,1,1,50.0,50.0,High_Risk,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test
+SYN-1198,huntington_disease__non_carrier__unknown,huntington_disease,Huntington Disease,Autosomal Dominant,non_carrier,unknown,0,0,0,0,1,1,0,0,,,Insufficient_Info,SIMULATED_MENDELIAN_RULE_SYNTHETIC,test

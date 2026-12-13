@@ -1,0 +1,260 @@
+[
+  {
+    "id": "MP-BETA-THAL",
+    "condition_key": "beta_thalassemia",
+    "title": "MedlinePlus Genetics: Beta thalassemia",
+    "publisher": "U.S. National Library of Medicine (NIH)",
+    "url": "https://medlineplus.gov/genetics/condition/beta-thalassemia/",
+    "license": "Public Domain (U.S. Government / NLM MedlinePlus)",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "Description",
+      "Causes",
+      "Inheritance",
+      "Additional Information & Resources",
+      "Patient Support and Advocacy Resources",
+      "Catalog of Genes and Diseases from OMIM",
+      "Related Health Topics",
+      "Understanding Genetics",
+      "Disclaimers"
+    ]
+  },
+  {
+    "id": "MP-SICKLE-CELL",
+    "condition_key": "sickle_cell",
+    "title": "MedlinePlus Genetics: Sickle cell disease",
+    "publisher": "U.S. National Library of Medicine (NIH)",
+    "url": "https://medlineplus.gov/genetics/condition/sickle-cell-disease/",
+    "license": "Public Domain (U.S. Government / NLM MedlinePlus)",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "Description",
+      "Causes",
+      "Inheritance",
+      "Additional Information & Resources",
+      "Patient Support and Advocacy Resources",
+      "Related Health Topics",
+      "MEDICAL ENCYCLOPEDIA",
+      "Related Medical Tests",
+      "Understanding Genetics",
+      "Disclaimers"
+    ]
+  },
+  {
+    "id": "MP-CYSTIC-FIBROSIS",
+    "condition_key": "cystic_fibrosis",
+    "title": "MedlinePlus Genetics: Cystic fibrosis",
+    "publisher": "U.S. National Library of Medicine (NIH)",
+    "url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis/",
+    "license": "Public Domain (U.S. Government / NLM MedlinePlus)",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "Description",
+      "Causes",
+      "Inheritance",
+      "Additional Information & Resources",
+      "Patient Support and Advocacy Resources",
+      "Related Health Topics",
+      "Understanding Genetics",
+      "Disclaimers"
+    ]
+  },
+  {
+    "id": "MP-HUNTINGTON",
+    "condition_key": "huntington_disease",
+    "title": "MedlinePlus Genetics: Huntington disease",
+    "publisher": "U.S. National Library of Medicine (NIH)",
+    "url": "https://medlineplus.gov/genetics/condition/huntington-disease/",
+    "license": "Public Domain (U.S. Government / NLM MedlinePlus)",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "Description",
+      "Causes",
+      "Inheritance",
+      "Additional Information & Resources",
+      "Genetic and Rare Diseases Information Center",
+      "Patient Support and Advocacy Resources",
+      "Understanding Genetics",
+      "Disclaimers"
+    ]
+  },
+  {
+    "id": "MP-HEMOPHILIA-A",
+    "condition_key": "hemophilia_a",
+    "title": "MedlinePlus Genetics: Hemophilia",
+    "publisher": "U.S. National Library of Medicine (NIH)",
+    "url": "https://medlineplus.gov/genetics/condition/hemophilia/",
+    "license": "Public Domain (U.S. Government / NLM MedlinePlus)",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "Description",
+      "Causes",
+      "Inheritance",
+      "Additional Information & Resources",
+      "Genetic and Rare Diseases Information Center",
+      "Patient Support and Advocacy Resources",
+      "MEDICAL ENCYCLOPEDIA",
+      "Understanding Genetics",
+      "Disclaimers"
+    ]
+  },
+  {
+    "id": "MP-DMD",
+    "condition_key": "duchenne_md",
+    "title": "MedlinePlus Genetics: Duchenne and Becker muscular dystrophy",
+    "publisher": "U.S. National Library of Medicine (NIH)",
+    "url": "https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/",
+    "license": "Public Domain (U.S. Government / NLM MedlinePlus)",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "Description",
+      "Causes",
+      "Inheritance",
+      "Additional Information & Resources",
+      "Genetic and Rare Diseases Information Center",
+      "Patient Support and Advocacy Resources",
+      "Catalog of Genes and Diseases from OMIM",
+      "MEDICAL ENCYCLOPEDIA",
+      "Understanding Genetics",
+      "Disclaimers"
+    ]
+  },
+  {
+    "id": "GR-BETA-THAL",
+    "condition_key": "beta_thalassemia",
+    "title": "Beta-Thalassemia — GeneReviews (NCBI Bookshelf NBK1426)",
+    "publisher": "NCBI / NIH",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK1426/",
+    "license": "NCBI Bookshelf Open Access / Educational Citation",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "GR-SICKLE-CELL",
+    "condition_key": "sickle_cell",
+    "title": "Sickle Cell Disease — GeneReviews (NCBI Bookshelf NBK1377)",
+    "publisher": "NCBI / NIH",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK1377/",
+    "license": "NCBI Bookshelf Open Access / Educational Citation",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "GR-CF",
+    "condition_key": "cystic_fibrosis",
+    "title": "Cystic Fibrosis — GeneReviews (NCBI Bookshelf NBK1250)",
+    "publisher": "NCBI / NIH",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK1250/",
+    "license": "NCBI Bookshelf Open Access / Educational Citation",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "GR-HD",
+    "condition_key": "huntington_disease",
+    "title": "Huntington Disease — GeneReviews (NCBI Bookshelf NBK1305)",
+    "publisher": "NCBI / NIH",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK1305/",
+    "license": "NCBI Bookshelf Open Access / Educational Citation",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "GR-HEMA",
+    "condition_key": "hemophilia_a",
+    "title": "Hemophilia A — GeneReviews (NCBI Bookshelf NBK1404)",
+    "publisher": "NCBI / NIH",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK1404/",
+    "license": "NCBI Bookshelf Open Access / Educational Citation",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "GR-DMD",
+    "condition_key": "duchenne_md",
+    "title": "Dystrophinopathies — GeneReviews (NCBI Bookshelf NBK1119)",
+    "publisher": "NCBI / NIH",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK1119/",
+    "license": "NCBI Bookshelf Open Access / Educational Citation",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "CLINVAR-HOME",
+    "condition_key": "all",
+    "title": "NCBI ClinVar — Clinical Variant Interpretation Database",
+    "publisher": "NCBI / NIH",
+    "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+    "license": "Public Domain (U.S. Government / NCBI)",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "ACMG-CARRIER-2021",
+    "condition_key": "all",
+    "title": "ACMG Practice Resource: Screening for Autosomal Recessive and X-Linked Conditions During Pregnancy and Preconception (2021)",
+    "publisher": "American College of Medical Genetics and Genomics",
+    "url": "https://www.gimjournal.org/article/S1098-3600(21)05079-4/fulltext",
+    "license": "Published Clinical Practice Guideline (Citation Metadata)",
+    "http_status": 403,
+    "accessible": false,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  },
+  {
+    "id": "GNOMAD-HOME",
+    "condition_key": "all",
+    "title": "gnomAD — Genome Aggregation Database (Population Allele Frequencies)",
+    "publisher": "Broad Institute",
+    "url": "https://gnomad.broadinstitute.org/",
+    "license": "CC0 1.0 / Open Data",
+    "http_status": 200,
+    "accessible": true,
+    "fetched_at": "2026-12-08T08:11:46.935724+00:00",
+    "sections_extracted": [
+      "External Reference Verification"
+    ]
+  }
+]

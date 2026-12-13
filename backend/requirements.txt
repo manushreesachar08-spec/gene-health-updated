@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+sqlalchemy==2.0.36
+pydantic==2.14.4
+PyJWT==2.10.1
+reportlab==4.2.5
+python-multipart==0.0.19
+cryptography==51.0.1
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+joblib==1.6.0
+chromadb==1.5.9
+google-genai==3.8.0
+httpx==0.28.1
+pytest==8.3.4

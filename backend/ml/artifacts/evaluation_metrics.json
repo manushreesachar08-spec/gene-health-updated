@@ -1,0 +1,290 @@
+{
+  "dataset_summary": {
+    "train_rows": 839,
+    "test_rows": 361,
+    "train_scenario_groups": 57,
+    "test_scenario_groups": 24,
+    "scenario_group_overlap": 0,
+    "label_origin": "SIMULATED_MENDELIAN_RULE_SYNTHETIC"
+  },
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.8006,
+      "precision_macro": 0.6689,
+      "recall_macro": 0.7121,
+      "f1_macro": 0.6868,
+      "confusion_matrix_labels": [
+        "High_Risk",
+        "Carrier_Risk",
+        "Low_Risk",
+        "Insufficient_Info"
+      ],
+      "confusion_matrix": [
+        [
+          65,
+          29,
+          0,
+          0
+        ],
+        [
+          36,
+          8,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          185
+        ]
+      ],
+      "per_class": {
+        "High_Risk": {
+          "precision": 0.6435643564356436,
+          "recall": 0.6914893617021277,
+          "f1-score": 0.6666666666666666,
+          "support": 94.0
+        },
+        "Carrier_Risk": {
+          "precision": 0.21621621621621623,
+          "recall": 0.1568627450980392,
+          "f1-score": 0.18181818181818182,
+          "support": 51.0
+        },
+        "Low_Risk": {
+          "precision": 0.8157894736842105,
+          "recall": 1.0,
+          "f1-score": 0.8985507246376812,
+          "support": 31.0
+        },
+        "Insufficient_Info": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 185.0
+        },
+        "accuracy": 0.8005540166204986,
+        "macro avg": {
+          "precision": 0.6688925115840176,
+          "recall": 0.7120880267000418,
+          "f1-score": 0.6867588932806323,
+          "support": 361.0
+        },
+        "weighted avg": {
+          "precision": 0.7806414133412412,
+          "recall": 0.8005540166204986,
+          "f1-score": 0.7889043390669309,
+          "support": 361.0
+        }
+      },
+      "cv_f1_macro_mean": 0.891,
+      "cv_f1_macro_std": 0.1486
+    },
+    "random_forest": {
+      "accuracy": 0.8809,
+      "precision_macro": 0.9215,
+      "recall_macro": 0.7892,
+      "f1_macro": 0.7713,
+      "confusion_matrix_labels": [
+        "High_Risk",
+        "Carrier_Risk",
+        "Low_Risk",
+        "Insufficient_Info"
+      ],
+      "confusion_matrix": [
+        [
+          94,
+          0,
+          0,
+          0
+        ],
+        [
+          43,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          185
+        ]
+      ],
+      "per_class": {
+        "High_Risk": {
+          "precision": 0.6861313868613139,
+          "recall": 1.0,
+          "f1-score": 0.8138528138528138,
+          "support": 94.0
+        },
+        "Carrier_Risk": {
+          "precision": 1.0,
+          "recall": 0.1568627450980392,
+          "f1-score": 0.2711864406779661,
+          "support": 51.0
+        },
+        "Low_Risk": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "Insufficient_Info": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 185.0
+        },
+        "accuracy": 0.8808864265927978,
+        "macro avg": {
+          "precision": 0.9215328467153285,
+          "recall": 0.7892156862745098,
+          "f1-score": 0.7712598136326949,
+          "support": 361.0
+        },
+        "weighted avg": {
+          "precision": 0.9182724386841095,
+          "recall": 0.8808864265927978,
+          "f1-score": 0.8485669611544067,
+          "support": 361.0
+        }
+      },
+      "cv_f1_macro_mean": 0.9476,
+      "cv_f1_macro_std": 0.0968
+    },
+    "rule_based_baseline": {
+      "accuracy": 0.8809,
+      "precision_macro": 0.9215,
+      "recall_macro": 0.7892,
+      "f1_macro": 0.7713,
+      "confusion_matrix_labels": [
+        "High_Risk",
+        "Carrier_Risk",
+        "Low_Risk",
+        "Insufficient_Info"
+      ],
+      "confusion_matrix": [
+        [
+          94,
+          0,
+          0,
+          0
+        ],
+        [
+          43,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          185
+        ]
+      ],
+      "per_class": {
+        "High_Risk": {
+          "precision": 0.6861313868613139,
+          "recall": 1.0,
+          "f1-score": 0.8138528138528138,
+          "support": 94.0
+        },
+        "Carrier_Risk": {
+          "precision": 1.0,
+          "recall": 0.1568627450980392,
+          "f1-score": 0.2711864406779661,
+          "support": 51.0
+        },
+        "Low_Risk": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "Insufficient_Info": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 185.0
+        },
+        "accuracy": 0.8808864265927978,
+        "macro avg": {
+          "precision": 0.9215328467153285,
+          "recall": 0.7892156862745098,
+          "f1-score": 0.7712598136326949,
+          "support": 361.0
+        },
+        "weighted avg": {
+          "precision": 0.9182724386841095,
+          "recall": 0.8808864265927978,
+          "f1-score": 0.8485669611544067,
+          "support": 361.0
+        }
+      }
+    }
+  },
+  "top_feature_importances_rf": [
+    {
+      "feature": "missing_info_count",
+      "importance": 0.2114
+    },
+    {
+      "feature": "unknown_status_flag",
+      "importance": 0.158
+    },
+    {
+      "feature": "mother_status_non_carrier",
+      "importance": 0.1011
+    },
+    {
+      "feature": "father_status_unknown",
+      "importance": 0.0823
+    },
+    {
+      "feature": "father_status_non_carrier",
+      "importance": 0.06
+    },
+    {
+      "feature": "mother_status_unknown",
+      "importance": 0.0541
+    },
+    {
+      "feature": "mother_status_affected",
+      "importance": 0.0384
+    },
+    {
+      "feature": "mother_affected",
+      "importance": 0.0355
+    },
+    {
+      "feature": "mother_status_carrier",
+      "importance": 0.0296
+    },
+    {
+      "feature": "mother_confirmed_carrier",
+      "importance": 0.0261
+    }
+  ],
+  "disclaimer": "Experimental ML condition-ranking module evaluated solely on synthetic rule-derived data. Performance reflects reproduction of simulated Mendelian rules rather than real-world clinical accuracy. ML outputs NEVER override deterministic Mendelian inheritance rules."
+}
